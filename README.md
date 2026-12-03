@@ -13,6 +13,19 @@ Le projet est un monorepo pnpm/Turborepo :
 - **`packages/typescript-config` et `packages/eslint-config`** : configurations
   partagées.
 
+## Informations sur le projet
+
+- **Choix techniques** : Next.js fournit l’interface web et NestJS l’API REST,
+  ce qui sépare l’affichage de la logique métier. Prisma avec SQLite simplifie
+  la persistance et le démarrage local. Zustand centralise l’état du tableau,
+  et `@dnd-kit` gère le déplacement des tâches. pnpm et Turborepo organisent le
+  monorepo et ses commandes.
+- **Temps réellement passé** : 4 heures.
+- **Outils d’IA** : 
+   - **OpenCode**: pour écriture des codes répétitifs et complètes les composents Reactjs utiles (comme Avatar, Badge, taskCard, etc...)
+   - **Copilot Fusion**: qui m'aide à la configuration, gestion des connexions entre les apps et la correction de bug
+- **Avec plus de temps** : je fais manuellement l'installation et la configuration afin de mieux repartir le code et avoir une base bien solid, mais sur certain communication et le ESLint qui à un leger problème qui m'a ralenti un peu
+
 ## Prérequis
 
 - Node.js **20 ou supérieur**
