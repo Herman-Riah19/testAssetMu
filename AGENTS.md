@@ -75,3 +75,5 @@ The root `.eslintrc.js` only lints the root (ignores `apps/**` and `packages/**`
 
 - `.github/copilot-instructions.md` — broader repo overview and command reference
 - `apps/api/AGENTS.md` — NestJS-specific conventions and Observe guidance
+- `apps/web/AGENTS.md` — front-end + shadcn/ui code rules (read before any UI work; load the `shadcn` skill)
+- `packages/ui/AGENTS.md` — `@workspace/ui` shared component/theme rules
