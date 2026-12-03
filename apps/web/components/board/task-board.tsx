@@ -8,9 +8,7 @@ import {
   rectIntersection,
   useSensor,
   useSensors,
-  type Announcements,
   type DragEndEvent,
-  type UniqueIdentifier,
 } from "@dnd-kit/core"
 import { PlusIcon } from "lucide-react"
 import { useShallow } from "zustand/react/shallow"
@@ -59,8 +57,8 @@ export function TaskBoard() {
   const showLoading = isLoading && tasks.length === 0
 
   function retry() {
-    void fetchTasks()
-    void fetchUsers()
+    fetchTasks()
+    fetchUsers()
   }
 
   function handleDragEnd(event: DragEndEvent) {
@@ -76,7 +74,7 @@ export function TaskBoard() {
       return
     }
 
-    void moveTask(taskId, over.id)
+    moveTask(taskId, over.id)
   }
 
   async function confirmDelete(task: Task) {
