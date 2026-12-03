@@ -188,8 +188,13 @@ interactive est disponible sur `/docs`.
 pnpm --filter web typecheck
 pnpm --filter web lint
 pnpm --filter web test
+pnpm --filter web exec playwright install chromium
+pnpm --filter web test:e2e
 pnpm --filter api lint
 pnpm --filter api test
 pnpm --filter api test:e2e
 pnpm build
 ```
+
+Les tests Playwright du front lancent Next.js automatiquement et simulent les
+réponses HTTP de l’API ; ils n’ont donc pas besoin de modifier la base SQLite.
