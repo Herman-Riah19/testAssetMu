@@ -1,4 +1,5 @@
 import js from "@eslint/js"
+import { fixupPluginRules } from "@eslint/compat"
 import pluginNext from "@next/eslint-plugin-next"
 import eslintConfigPrettier from "eslint-config-prettier"
 import pluginReact from "eslint-plugin-react"
@@ -20,6 +21,9 @@ export const nextJsConfig = [
   ...tseslint.configs.recommended,
   {
     ...pluginReact.configs.flat.recommended,
+    plugins: {
+      react: fixupPluginRules(pluginReact),
+    },
     languageOptions: {
       ...pluginReact.configs.flat.recommended.languageOptions,
       globals: {
